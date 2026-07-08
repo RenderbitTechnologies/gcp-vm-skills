@@ -139,4 +139,4 @@ gcp-vm-skills/
 
 ## License
 
-MIT
+[MIT](./LICENSE)
