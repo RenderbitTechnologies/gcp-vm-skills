@@ -4,7 +4,7 @@ AI agent skills for deploying and managing back-end and full-stack applications 
 
 ## Skills
 
-### [`gcp-node-vm-deploy`](./gcp-node-vm-deploy/SKILL.md)
+### [`gcp-node-postgres-vm-deploy`](./gcp-node-postgres-vm-deploy/SKILL.md)
 
 Provisions a GCP Compute Engine VM and wires up a full production stack:
 
@@ -77,10 +77,10 @@ npx skills add RenderbitTechnologies/gcp-vm-skills
 Download the `.skill` file for a specific skill from the [Releases](https://github.com/RenderbitTechnologies/gcp-vm-skills/releases) page, then install it:
 
 ```shell
-# Example for gcp-node-vm-deploy
-unzip gcp-node-vm-deploy.skill -d ~/.agents/skills/
-ln -s "../../.agents/skills/gcp-node-vm-deploy" \
-      ~/.claude/skills/gcp-node-vm-deploy
+# Example for gcp-node-postgres-vm-deploy
+unzip gcp-node-postgres-vm-deploy.skill -d ~/.agents/skills/
+ln -s "../../.agents/skills/gcp-node-postgres-vm-deploy" \
+      ~/.claude/skills/gcp-node-postgres-vm-deploy
 ```
 
 ### Claude Code (manual)
@@ -90,13 +90,13 @@ ln -s "../../.agents/skills/gcp-node-vm-deploy" \
 git clone https://github.com/RenderbitTechnologies/gcp-vm-skills.git /tmp/gcp-vm-skills
 
 # 2. Copy the skill(s) you want
-mkdir -p ~/.agents/skills/gcp-node-vm-deploy
-cp -r /tmp/gcp-vm-skills/gcp-node-vm-deploy/. \
-      ~/.agents/skills/gcp-node-vm-deploy/
+mkdir -p ~/.agents/skills/gcp-node-postgres-vm-deploy
+cp -r /tmp/gcp-vm-skills/gcp-node-postgres-vm-deploy/. \
+      ~/.agents/skills/gcp-node-postgres-vm-deploy/
 
 # 3. Create the symlink Claude Code needs
-ln -s "../../.agents/skills/gcp-node-vm-deploy" \
-      ~/.claude/skills/gcp-node-vm-deploy
+ln -s "../../.agents/skills/gcp-node-postgres-vm-deploy" \
+      ~/.claude/skills/gcp-node-postgres-vm-deploy
 ```
 
 Restart Claude Code — the skill will appear automatically.
@@ -123,7 +123,7 @@ Claude will walk you through the full provisioning flow, filling in your project
 
 ```
 gcp-vm-skills/
-├── gcp-node-vm-deploy/
+├── gcp-node-postgres-vm-deploy/
 │   ├── SKILL.md              # Skill instructions and deploy script templates
 │   └── references/
 │       └── templates.md      # Shell script and config file templates
