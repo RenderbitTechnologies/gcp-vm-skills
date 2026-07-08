@@ -34,7 +34,7 @@ Provisions a GCP Compute Engine VM and wires up a full production stack:
 
 Includes a troubleshooting section for `Permission denied (publickey)` SSH errors.
 
-### [`gcp-mongodb-vm-deploy`](./gcp-mongodb-vm-deploy/SKILL.md)
+### [`gcp-node-mongodb-vm-deploy`](./gcp-node-mongodb-vm-deploy/SKILL.md)
 
 Deploys a Node.js + MongoDB (Mongoose) backend to a GCP Compute Engine VM with PM2, Caddy (auto-HTTPS), and GitHub Actions auto-deploy on every push to `main`.
 
@@ -127,7 +127,7 @@ gcp-vm-skills/
 │   ├── SKILL.md              # Skill instructions and deploy script templates
 │   └── references/
 │       └── templates.md      # Shell script and config file templates
-├── gcp-mongodb-vm-deploy/
+├── gcp-node-mongodb-vm-deploy/
 │   ├── SKILL.md              # Skill instructions and deploy script templates
 │   └── references/
 │       └── templates.md      # Shell script and config file templates
