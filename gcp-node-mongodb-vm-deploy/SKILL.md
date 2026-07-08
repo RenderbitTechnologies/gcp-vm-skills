@@ -1,5 +1,5 @@
 ---
-name: gcp-mongodb-vm-deploy
+name: gcp-node-mongodb-vm-deploy
 description: >
   Deploy a Node.js + MongoDB (Mongoose) backend to a GCP Compute Engine VM, with PM2 + Caddy
   (auto-HTTPS) + GitHub Actions auto-deploy on every push to main. Use this skill whenever the
