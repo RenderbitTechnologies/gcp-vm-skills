@@ -178,6 +178,6 @@ action's `with:` block if the user wants longer-lived previews.
 ```
 {{NODE_VERSION}}
 ```
-If a sibling backend already exists (deployed via `gcp-node-vm-deploy` / `gcp-mongodb-vm-deploy`),
+If a sibling backend already exists (deployed via `gcp-node-postgres-vm-deploy` / `gcp-node-mongodb-vm-deploy`),
 match its Node version rather than picking a fresh default — check that skill's VM bootstrap
 script or `.nvmrc` for the number actually in use.

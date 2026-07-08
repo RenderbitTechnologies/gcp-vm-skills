@@ -13,7 +13,7 @@ description: >
   bugs), or when troubleshooting an existing Firebase Hosting + GitHub Actions setup (preview
   deploys failing for Dependabot PRs, SPA routes 404ing on refresh, secrets not reaching the
   build). For deploying the backend/API half of the same monorepo to a VM instead, see
-  `gcp-node-vm-deploy` / `gcp-mongodb-vm-deploy`.
+  `gcp-node-postgres-vm-deploy` / `gcp-node-mongodb-vm-deploy`.
 ---
 
 # Firebase + Vite/React Frontend Deploy
@@ -68,7 +68,7 @@ catch-all rewrite to `index.html` or a hard refresh on any non-root route 404s. 
 nearly every modern React SPA; treat "no rewrite" as the exception, not the default.
 
 **Check for a monorepo layout and Node version parity.** If the frontend lives in a subdirectory
-next to a backend that's *already* deployed (e.g. via `gcp-node-vm-deploy`), check what Node
+next to a backend that's *already* deployed (e.g. via `gcp-node-postgres-vm-deploy`), check what Node
 version that backend pins (its `.nvmrc` or VM bootstrap script) and match it here — an
 unnecessary Node version mismatch between the two halves of one app is a common source of "works
 on the backend CI, fails on the frontend CI" confusion for no real reason.
