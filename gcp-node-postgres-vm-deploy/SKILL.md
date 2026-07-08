@@ -1,5 +1,5 @@
 ---
-name: gcp-node-vm-deploy
+name: gcp-node-postgres-vm-deploy
 description: >
   Deploy a Node.js backend to a GCP Compute Engine VM and set up automated GitHub Actions deploys.
   Use this skill whenever the user wants to: provision a GCP VM for a Node.js/Express app, migrate
