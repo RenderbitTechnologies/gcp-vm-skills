@@ -2,17 +2,14 @@
 name: firebase-react-vite-deploy
 description: >
   Deploy a Vite + React (or any Vite-based) frontend to Firebase Hosting, with GitHub Actions
-  auto-deploy on every push to main plus ephemeral preview deploys for every pull request
-  (including Dependabot PRs), and an optional custom domain. Use this skill whenever the user
-  wants to deploy a Vite/React frontend to Firebase Hosting, set up "firebase deploy" via GitHub
-  Actions, add PR preview channels for a frontend, wire up a custom domain on Firebase Hosting, or
-  asks to "put my frontend on Firebase" / "deploy this Vite app" / "set up firebase hosting".
-  Also use when the app lives in a monorepo subdirectory (e.g. `frontend/` next to a `backend/`),
-  when env vars are consumed via `import.meta.env` / `VITE_*` (these are inlined at **build
-  time**, not read at runtime — a common source of "why is it hitting localhost in production"
-  bugs), or when troubleshooting an existing Firebase Hosting + GitHub Actions setup (preview
-  deploys failing for Dependabot PRs, SPA routes 404ing on refresh, secrets not reaching the
-  build). For deploying the backend/API half of the same monorepo to a VM instead, see
+  auto-deploy on push to main, ephemeral PR preview deploys (including Dependabot PRs), and an
+  optional custom domain. Use when the user wants to deploy a Vite/React frontend to Firebase
+  Hosting, set up "firebase deploy" via GitHub Actions, add PR preview channels, wire up a custom
+  domain on Firebase Hosting, or asks to "put my frontend on Firebase" / "deploy this Vite app" /
+  "set up firebase hosting". Also use for monorepo subdirectory apps (e.g. `frontend/` next to
+  `backend/`), `import.meta.env` / `VITE_*` build-time env vars, or troubleshooting an existing
+  Firebase Hosting + GitHub Actions setup (Dependabot preview failures, SPA 404s on refresh,
+  secrets not reaching the build). For the backend/API half of the same monorepo, see
   `gcp-node-postgres-vm-deploy` / `gcp-node-mongodb-vm-deploy`.
 ---
 
