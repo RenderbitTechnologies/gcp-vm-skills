@@ -1,18 +1,17 @@
 ---
 name: gcp-cloudrun-firebase-deploy
 description: >
-  Deploy a Docker/Python (or any containerized) backend to Google Cloud Run, wire up GitHub Actions
-  for keyless CI/CD via Workload Identity Federation, and put a custom domain in front of it with
-  Firebase Hosting. Use this skill whenever the user wants to: deploy a Dockerized app to Cloud Run,
-  set up "gcloud run deploy" via GitHub Actions, move a container off a VM/VPS/Docker Compose setup
-  onto serverless infrastructure, put a custom domain on a Cloud Run service, or asks anything like
-  "deploy this to Cloud Run", "set up CI/CD for my Docker app on GCP", or "host this on Firebase but
-  it's a backend not a static site" (Firebase Hosting's `run` rewrite target is exactly for this).
-  Also use for troubleshooting an existing Cloud Run + GitHub Actions setup — WIF auth failures,
-  a container that won't bind to Cloud Run's port, secrets not reaching the container, GitHub Actions
-  variables that mysteriously vanished, or a push rejected for lacking the `workflow` OAuth scope.
-  For a static frontend (Vite/React) instead, see `firebase-react-vite-deploy`; for a persistent VM
-  instead of serverless, see `gcp-node-postgres-vm-deploy` / `gcp-node-mongodb-vm-deploy`.
+  Deploy a Docker/Python (or any containerized) backend to Google Cloud Run, wire up keyless
+  GitHub Actions CI/CD via Workload Identity Federation, and front it with a custom domain via
+  Firebase Hosting. Use whenever the user wants to deploy a Dockerized app to Cloud Run, set up
+  "gcloud run deploy" via GitHub Actions, move a container off a VM/VPS/Docker Compose setup onto
+  serverless infra, put a custom domain on Cloud Run, or says "deploy this to Cloud Run" / "set up
+  CI/CD for my Docker app on GCP" / "host this on Firebase but it's a backend" (Firebase Hosting's
+  `run` rewrite is for exactly this). Also use for troubleshooting an existing setup — WIF auth
+  failures, a container not binding to Cloud Run's port, secrets not reaching the container,
+  vanished GitHub Actions variables, or a push rejected for lacking the `workflow` OAuth scope.
+  For a static frontend, see `firebase-react-vite-deploy`; for a persistent VM, see
+  `gcp-node-postgres-vm-deploy` / `gcp-node-mongodb-vm-deploy`.
 ---
 
 # GCP Cloud Run + Firebase Hosting Deploy

@@ -11,9 +11,7 @@ description: >
   subdirectory (e.g. backend/), or when troubleshooting a MongoDB/Caddy/PM2 deploy that's already
   in progress (caddy.service failing to start, mongod auth issues, stale scp'd deploy scripts,
   lost MongoDB passwords, GitHub PAT/deploy-key confusion for private repo cloning on a VM). For
-  Postgres/Prisma-based apps use gcp-node-vm-deploy instead. For a serverless, containerized deploy
-  instead of a persistent VM (Docker app, scale-to-zero, no server to patch), see
-  `gcp-cloudrun-firebase-deploy` instead.
+  Postgres apps use gcp-node-vm-deploy; for serverless, see `gcp-cloudrun-firebase-deploy`.
 ---
 
 # GCP Node.js + MongoDB VM Deploy
