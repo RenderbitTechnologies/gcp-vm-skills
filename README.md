@@ -64,6 +64,20 @@ Deploys a Vite + React (or any Vite-based) frontend to Firebase Hosting, with Gi
 
 Covers the full lifecycle: Firebase project scaffold, Vite config, GitHub Actions workflows, CI secrets, and optional custom domain setup.
 
+### [`gcp-cloudrun-firebase-deploy`](./gcp-cloudrun-firebase-deploy/SKILL.md)
+
+Deploys a Dockerized (or any containerized) backend to Google Cloud Run, with GitHub Actions auto-deploy on every push to `main` via keyless Workload Identity Federation, and an optional custom domain fronted by Firebase Hosting.
+
+| Component | Choice |
+|---|---|
+| Compute | Cloud Run (fully managed, scales to zero, no VM to patch) |
+| Registry | Google Artifact Registry |
+| CI/CD | GitHub Actions — keyless auth via Workload Identity Federation (no long-lived GCP keys) |
+| Secrets | Google Secret Manager |
+| Domain | Custom domain via Firebase Hosting's `run` rewrite (optional) |
+
+Covers the full lifecycle: Dockerfile `$PORT` fix, GCP project/API/Artifact Registry setup, Secret Manager, WIF + CI service account setup, GitHub Actions workflow scaffolding, bootstrap manual deploy, Firebase Hosting setup, and end-to-end verification/rollback. Includes a troubleshooting section for WIF auth failures, containers that won't bind to Cloud Run's port, secrets not reaching the container, and GitHub Actions variables/OAuth scope issues.
+
 ## Installation
 
 ### Via skills CLI (recommended)
@@ -116,6 +130,8 @@ Once installed, trigger the skill by telling Claude Code something like:
 - *"Deploy my Node.js + MongoDB backend to a GCP VM"*
 - *"Deploy my React app to Firebase Hosting with auto-deploy"*
 - *"Set up Firebase preview deploys for my PRs"*
+- *"Deploy this Dockerized app to Cloud Run"*
+- *"Set up CI/CD for my Docker app on GCP"*
 
 Claude will walk you through the full provisioning flow, filling in your project's real values for every placeholder.
 
@@ -131,10 +147,14 @@ gcp-vm-skills/
 │   ├── SKILL.md              # Skill instructions and deploy script templates
 │   └── references/
 │       └── templates.md      # Shell script and config file templates
-└── firebase-react-vite-deploy/
+├── firebase-react-vite-deploy/
+│   ├── SKILL.md              # Skill instructions and deploy script templates
+│   └── references/
+│       └── templates.md      # Firebase project reference templates
+└── gcp-cloudrun-firebase-deploy/
     ├── SKILL.md              # Skill instructions and deploy script templates
     └── references/
-        └── templates.md      # Firebase project reference templates
+        └── templates.md      # GitHub Actions workflow and config file templates
 ```
 
 ## License

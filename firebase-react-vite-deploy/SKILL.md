@@ -10,7 +10,10 @@ description: >
   `backend/`), `import.meta.env` / `VITE_*` build-time env vars, or troubleshooting an existing
   Firebase Hosting + GitHub Actions setup (Dependabot preview failures, SPA 404s on refresh,
   secrets not reaching the build). For the backend/API half of the same monorepo, see
-  `gcp-node-postgres-vm-deploy` / `gcp-node-mongodb-vm-deploy`.
+  `gcp-node-postgres-vm-deploy` / `gcp-node-mongodb-vm-deploy` for a persistent VM, or
+  `gcp-cloudrun-firebase-deploy` if the backend is a Docker container going to Cloud Run instead
+  (that skill also covers Firebase Hosting's `run` rewrite, which pairs a Cloud Run backend with
+  this same Hosting setup on one domain).
 ---
 
 # Firebase + Vite/React Frontend Deploy

@@ -7,6 +7,8 @@ description: >
   configure SSH-based GitHub Actions CD, or perform any "deploy my backend to GCP" request.
   Also use when the user mentions deploy scripts (setup-vm.sh, deploy.sh, Caddyfile, ecosystem.config.cjs,
   backup.sh) in a GCP context. Even if the user only says "help me set up auto-deploy to GCP", use this skill.
+  For a serverless, containerized deploy instead of a persistent VM (Docker app, scale-to-zero,
+  no server to patch), see `gcp-cloudrun-firebase-deploy` instead.
 ---
 
 # GCP Node.js VM Deploy
