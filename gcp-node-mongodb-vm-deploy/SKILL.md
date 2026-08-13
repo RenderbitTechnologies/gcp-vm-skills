@@ -11,7 +11,7 @@ description: >
   subdirectory (e.g. backend/), or when troubleshooting a MongoDB/Caddy/PM2 deploy that's already
   in progress (caddy.service failing to start, mongod auth issues, stale scp'd deploy scripts,
   lost MongoDB passwords, GitHub PAT/deploy-key confusion for private repo cloning on a VM). For
-  Postgres apps use gcp-node-vm-deploy; for serverless, see `gcp-cloudrun-firebase-deploy`.
+  Postgres apps use gcp-node-postgres-vm-deploy; for serverless, see `gcp-cloudrun-firebase-deploy`.
 ---
 
 # GCP Node.js + MongoDB VM Deploy
@@ -20,7 +20,7 @@ Provisions a GCP Compute Engine VM, bootstraps it with Node.js + MongoDB Communi
 deploys a Mongoose-based Node.js app, and wires up GitHub Actions for automated deploys on every
 push to `main`.
 
-This is the MongoDB sibling of `gcp-node-vm-deploy` (which assumes Postgres + Prisma). Every step
+This is the MongoDB sibling of `gcp-node-postgres-vm-deploy` (which assumes Postgres + Prisma). Every step
 below reflects a **real production deploy** and the actual failures hit along the way — not just
 the happy path. Read the "Hard-won lessons" callouts closely; they exist because skipping them
 cost real debugging time once already.
